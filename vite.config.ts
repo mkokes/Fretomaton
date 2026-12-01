@@ -27,8 +27,8 @@ export default defineConfig(({ mode }) => {
           short_name: 'Fretomaton',
           description:
             'Printable 1:1 fretboard templates and bridge compensation for guitars, basses, and ukuleles',
-          theme_color: '#242424',
-          background_color: '#242424',
+          theme_color: '#1C1410',
+          background_color: '#1C1410',
           display: 'standalone',
           icons: [
             { src: 'pwa-64x64.png', sizes: '64x64', type: 'image/png' },

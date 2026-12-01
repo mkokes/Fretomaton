@@ -5,8 +5,8 @@
     <link rel="icon" href="/favicon.ico" sizes="48x48" />
     <link rel="apple-touch-icon" href="/apple-touch-icon-180x180.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#242424" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#F6EFE4" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#1C1410" media="(prefers-color-scheme: dark)" />
     <!-- Apply the saved theme before first paint. Keep in sync with src/utils/theme.ts. -->
     <script>
       (function () {
@@ -14,7 +14,7 @@
           var theme = localStorage.getItem('fretomaton-theme');
           if (theme === 'light' || theme === 'dark') {
             document.documentElement.dataset.theme = theme;
-            var color = theme === 'dark' ? '#242424' : '#FFFFFF';
+            var color = theme === 'dark' ? '#1C1410' : '#F6EFE4';
             document.querySelectorAll('meta[name="theme-color"]').forEach(function (meta) {
               meta.content = color;
             });
@@ -22,6 +22,12 @@
         } catch (e) {}
       })();
     </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Chango&family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=JetBrains+Mono:wght@400;500;600&family=Montserrat:wght@400;500;600&display=swap"
+    />
     <title>Fretomaton - Fretboard Template Builder</title>
   </head>
   <body>

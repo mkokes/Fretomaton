@@ -5,7 +5,7 @@
 export type ThemePreference = 'system' | 'light' | 'dark';
 
 export const THEME_STORAGE_KEY = 'fretomaton-theme';
-export const THEME_COLORS = { light: '#FFFFFF', dark: '#242424' } as const;
+export const THEME_COLORS = { light: '#F6EFE4', dark: '#1C1410' } as const;
 
 const listeners = new Set<() => void>();
 
